@@ -1,0 +1,167 @@
+:root {
+    --font-body: 'Outfit', sans-serif;
+    --font-heading: 'Young Serif', serif;
+
+    --white: hsl(0, 0%, 100%);
+    --stone-100: hsl(30, 54%, 90%);
+    --stone-150: hsl(30, 18%, 87%);
+    --stone-600: hsl(30, 10%, 34%);
+    --stone-900: hsl(24, 5%, 18%);
+
+    --brown-800: hsl(14, 45%, 36%);
+
+    --rose-800: hsl(332, 51%, 32%);
+    --rose-50: hsl(330, 100%, 98%);
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--stone-100);
+    color: var(--stone-600);
+    font-size: 16px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+h1, h2 {
+    font-family: var(--font-heading);
+    color: var(--brown-800);
+    font-weight: 400;
+}
+
+h1 {
+    color: var(--stone-900);
+}
+
+.label {
+    font-weight: 700;
+}
+
+.recipe-card {
+    max-width: 736px;
+    padding: 2rem;
+    background-color: var(--white);
+    border-radius: 16px;
+    line-height: 1.5;
+}
+
+img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.description h1 {
+    margin: 20px 0;
+}
+
+.prep-time {
+    padding: 1.5rem;
+    background-color: var(--rose-50);
+    border-radius: 12px;
+    margin: 24px 0;
+}
+
+.prep-time ul {
+    line-height: 2;
+    padding: 0 1.5rem;
+}
+
+.prep-time ::marker {
+    color: var(--rose-800);
+}
+
+.prep-time li {
+    padding: 0 1.5rem;
+}
+
+.prep-time h2 {
+    color: var(--rose-800);
+    font-family: var(--font-body);
+    font-weight: 600;
+}
+
+.ingredients {
+    border-bottom: 1px solid var(--stone-150);
+}
+
+.ingredients ul {
+    line-height: 2;
+    padding: 0 1.5rem;
+    margin-bottom: 28px;
+}
+
+.ingredients li {
+    padding: 0 1rem;
+}
+
+.ingredients h2 {
+    margin: 24px 0;
+}
+
+.ingredients ::marker {
+    color: var(--brown-800);
+}
+
+.instructions {
+    border-bottom: 1px solid var(--stone-150);
+    margin-top: 28px;
+}
+
+.instructions ::marker {
+    color: var(--brown-800);
+    font-weight: 700;
+}
+
+.instructions h2 {
+    margin-bottom: 16px;
+}
+
+.instructions span {
+    line-height: 2;
+}
+
+.instructions ol {
+    padding-left: 1.5rem;
+    margin-bottom: 28px;
+}
+
+.instructions li {
+    padding: 0 1rem;
+}
+
+.nutrition h2 {
+    margin: 24px 0 24px 0;
+}
+
+.nutrition table {
+    width: 90%;
+    border-collapse: collapse;
+}
+
+.nutrition td {
+    border-bottom: 1px solid var(--stone-150);
+    padding: 12px 30px;
+}
+
+.nutrition tr:last-child td {
+    border-bottom: none;
+}
+
+.value {
+    color: var(--brown-800);
+    font-weight: 700;
+}
+
+.nutrition p {
+    margin-bottom: 16px;
+}
